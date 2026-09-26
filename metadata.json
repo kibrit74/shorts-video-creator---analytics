@@ -1,0 +1,6 @@
+{
+  "name": "Shorts Video Creator & Analytics",
+  "description": "TikTok, Instagram Reels ve YouTube Shorts için yapay zeka destekli altyazılı video üretimi, seslendirme simülasyonu ve viral trend analiz aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
